@@ -1,0 +1,13 @@
+{
+  "product_id": "prod-halden-trail-3239f18a",
+  "version": "v1",
+  "language": "python",
+  "rationale": "A self-contained stdio JSON-RPC v1 refund policy engine for Halden Trail. It enforces refund rules, hardware approval gates, loan duration limits, and idempotent mutating calls via world.call, reading newline-delimited JSON from stdin and writing results to stdout.",
+  "build_command": null,
+  "run_command": [
+    "/usr/bin/python3",
+    "main.py"
+  ],
+  "protocol": "stdio_jsonrpc_v1",
+  "test_language": "python"
+}
